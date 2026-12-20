@@ -1,61 +1,54 @@
 {
   "announcement_gif": "https://raw.githubusercontent.com/scoobtianism/TagBlockReleases/main/assets/announcement.gif",
   "announcement_notes": [
-    "[0.2a] TagBlock 0.2a Release is live!",
-    "[0.1a] Auto-extracts from ZIP on first launch",
-    "[Legacy] 0.7cx, 0.1c-0.3c, and 0.1a Pre-Release use direct EXE downloads"
+    "[builds] LEGACY AND CURRENT RELEASES.",
+    "[0.1a] TagBlock0.1a_Release.zip auto-extracts on first launch",
+    "[Legacy] 0.1a Pre-Release through 0.7cx are direct EXE builds"
   ],
   "discord_url": "https://discord.gg/YOUR_INVITE",
   "versions": [
-    {
-      "id": "0.2a",
-      "name": "TagBlock 0.2a",
-      "category": "Releases",
-      "type": "jar",
-      "url": "https://github.com/YOUR_USER/TagBlock-Repo/releases/download/0.2a/TagBlock_0.2a.jar"
-    },
     {
       "id": "0.1a",
       "name": "TagBlock 0.1a",
       "category": "Releases",
       "type": "zip",
-      "launch_target": "TagBlock-0.1a.jar",
-      "url": "https://github.com/YOUR_USER/TagBlock-Repo/releases/download/0.1a/TagBlock_0.1a.zip"
+      "launch_target": "TagBlock0.1a_Release.exe",
+      "url": "https://github.com/scoobtianism/TagBlockReleases/releases/download/builds/TagBlock0.1a_Release.zip"
     },
     {
       "id": "0.1a-pre",
       "name": "TagBlock 0.1a Pre-Release",
       "category": "Legacy",
       "type": "exe",
-      "url": "https://github.com/YOUR_USER/TagBlock-Repo/releases/download/0.1a-pre/TagBlock_0.1a-pre.exe"
-    },
-    {
-      "id": "0.3c",
-      "name": "TagBlock 0.3c",
-      "category": "Legacy",
-      "type": "exe",
-      "url": "https://github.com/YOUR_USER/TagBlock-Repo/releases/download/0.3c/TagBlock_0.3c.exe"
-    },
-    {
-      "id": "0.2c",
-      "name": "TagBlock 0.2c",
-      "category": "Legacy",
-      "type": "exe",
-      "url": "https://github.com/scoobtianism/TagBlock-Repo/releases/download/0.2c/TagBlock_0.2c.exe"
+      "url": "https://github.com/scoobtianism/TagBlockReleases/releases/download/builds/TagBlock_0.1a.Pre-Release.exe"
     },
     {
       "id": "0.1c",
       "name": "TagBlock 0.1c",
       "category": "Legacy",
       "type": "exe",
-      "url": "https://github.com/scoobtianism/TagBlockReleases/releases/download/0.1c/TagBlock_0.1c.exe"
+      "url": "https://github.com/scoobtianism/TagBlockReleases/releases/download/builds/TagBlock_0.1c.exe"
+    },
+    {
+      "id": "0.2c",
+      "name": "TagBlock 0.2c",
+      "category": "Legacy",
+      "type": "exe",
+      "url": "https://github.com/scoobtianism/TagBlockReleases/releases/download/builds/TagBlock_0.2c.exe"
+    },
+    {
+      "id": "0.3c",
+      "name": "TagBlock 0.3c",
+      "category": "Legacy",
+      "type": "exe",
+      "url": "https://github.com/scoobtianism/TagBlockReleases/releases/download/builds/TagBlock_0.3c.exe"
     },
     {
       "id": "0.7cx",
       "name": "TagBlock 0.7cx",
       "category": "Legacy",
       "type": "exe",
-      "url": "https://github.com/scoobtianism/TagBlockReleases/releases/download/0.7cx/TagBlock_0.7cx.exe"
+      "url": "https://github.com/scoobtianism/TagBlockReleases/releases/download/builds/TagBlock_0.7cx.exe"
     }
   ]
 }
