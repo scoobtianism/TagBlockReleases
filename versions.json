@@ -8,6 +8,13 @@
   "discord_url": "https://discord.gg/YOUR_INVITE",
   "versions": [
     {
+      "id": "0.3a",
+      "name": "TagBlock 0.3a",
+      "category": "Releases",
+      "type": "jar",
+      "url": "https://github.com/scoobtianism/TagBlockReleases/releases/download/builds/TagBlock_0.3a.jar"
+    },
+    {
       "id": "0.2a",
       "name": "TagBlock 0.2a",
       "category": "Releases",
